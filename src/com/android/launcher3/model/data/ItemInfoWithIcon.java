@@ -113,6 +113,7 @@ public abstract class ItemInfoWithIcon extends ItemInfo {
      */
     public static final int FLAG_DISABLED_VERSION_LOWER = 1 << 12;
 
+    // Keep suspended app icons colored instead of grayscale.
     public static final int FLAG_DISABLED_MASK = FLAG_DISABLED_SAFEMODE
             | FLAG_DISABLED_NOT_AVAILABLE
             | FLAG_DISABLED_QUIET_USER | FLAG_DISABLED_BY_PUBLISHER | FLAG_DISABLED_LOCKED_USER
